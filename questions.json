@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "This Venn diagram shows information about some people.<br><img width='40%' src='./assests/images/1.png'><br> How many people have blue eyes and also wear hats?",
+    "options": ["10", "11", "4", "15"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Customers at a coffee shop can choose sugar and milk in their coffee. The Venn diagram below shows customer choices.<br><img width='40%' src='./assests/images/2.png'><br> How many customers do not choose sugar in their coffee?",
+    "options": ["8", "12", "20", "22"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Liam surveys 40 people about their pets. 17 own a rabbit, 14 own a cat, and 7 own both.<br> Choose the correct representation of this information in a Venn diagram.",
+    "options": ["./optionImg/3.png", "./optionImg/4.png", "./optionImg/5.png", "./optionImg/6.png"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "At a school carnival, people bought popcorn and drinks. The Venn diagram below shows the numbers.<br><img width='40%' src='./assests/images/3.png'><br> Popcorn costs $3, and drinks cost $2. A total of $262 was spent. How many people bought both?",
+    "options": ["27", "48", "22", "30"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A survey found that 82% like strawberry ice cream and 70% like chocolate ice cream. 4% like neither.<br> Find the percentage of people who like both.",
+    "options": ["151%", "56%", "12%", "4%"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Among 80 people:<br> 7 like both ice cream and cake.<br> 10 like only ice cream.<br> 14 like only cake.<br> Choose the correct representation of this information in a Venn diagram.",
+    "options": ["./optionImg/8.png", "./optionImg/9.png", "./optionImg/10.png", "./optionImg/11.png"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "In a neighborhood of 160 people:<br> 96 people have dogs, <br>⅜ of the dog owners also have a cat,<br> 33 have neither.<br> How many people have only a cat?",
+    "options": ["31", "36", "60", "72"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "In a school survey of 125 students:<br> 66 students like football.<br> 35 students like basketball.<br> 40 students like neither.<br> How many students like both football and basketball?",
+    "options": ["8", "16", "20", "30"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "A survey of 120 students was conducted about device ownership:<br> 1/3 of the students do not own a laptop.<br> 35% of the laptop owners also own a tablet.<br> 10 students own neither.<br> Choose the correct Venn diagram for this information.",
+    "options": ["./optionImg/12.png", "./optionImg/13.png", "./optionImg/14.png", "./optionImg/15.png"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "A Venn diagram is drawn with ξ = {square, rectangle, parallelogram, rhombus}. Which quadrilateral should be placed in the shaded region of Set A (quadrilaterals with all 90° angles) and Set B (quadrilaterals with four equal sides)?<br><img width='40%' src='./assests/images/4.png'><br>",
+    "options": ["Square", "Rectangle", "Parallelogram", "Rhombus"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "A media company is assembling a new podcast. During editing, they combine clips containing dialogue, music, or both, with frequencies given in the Venn diagram.<br><img width='40%' src='./assests/images/5.png'><br> How many clips did not contain dialogue?",
+    "options": ["7", "9", "11", "13"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which of the following numbers will come in the shaded region?<br> 4, 6, 9, 16, 24, 25<br><img width='50%' src='./assests/images/6.png'><br>",
+    "options": ["6, 9, 16", "4, 6, 16, 24", "4, 6, 9, 25", "4, 9"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Given a universal set of numbers from 1 to 20:<br> Set A = Prime numbers in universal set.<br> Set B = Multiples of 4 in the universal set.<br><img width='40%' src='./assests/images/7.png'><br> Which of the following will come in the shaded region (intersection)?",
+    "options": ["Nothing", "0", "4", "8"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Place these values onto the given Venn diagram and use your diagram to find the number of elements in the shaded region.<br> Universal set: {1,2,3,4,5,6,7,8,9,10},<br> T = triangular numbers,<br> P = prime numbers<br><img width='40%' src='./assests/images/8.png'><br>",
+    "options": ["1", "3", "2", "5"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Which set of objects is represented by the Venn diagram below?<br><img width='50%' src='./assests/images/9.png'><br>",
+    "options": ["./optionImg/16.png", "./optionImg/17.png", "./optionImg/18.png", "./optionImg/19.png"],
+    "correct": 0
+  }
+]
