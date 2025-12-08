@@ -80,8 +80,8 @@
   {
     "questionNo": "Q14",
     "question": "Place these values onto the given Venn diagram and use your diagram to find the number of elements in the shaded region.<br> Universal set: {1,2,3,4,5,6,7,8,9,10},<br> T = triangular numbers,<br> P = prime numbers<br><img width='40%' src='./assests/images/8.png'><br>",
-    "options": ["1", "3", "2", "5"],
-    "correct": 2
+    "options": ["6", "3", "4", "7"],
+    "correct": 1
   },
   {
     "questionNo": "Q15",
@@ -90,3 +90,4 @@
     "correct": 0
   }
 ]
+
